@@ -13,6 +13,8 @@ export default {
         extend: {
             fontFamily: {
                 sans: ['Figtree', ...defaultTheme.fontFamily.sans],
+                ui: ['"Public Sans"', ...defaultTheme.fontFamily.sans],
+                editorial: ['"Crimson Pro"', ...defaultTheme.fontFamily.serif],
             },
         },
     },
